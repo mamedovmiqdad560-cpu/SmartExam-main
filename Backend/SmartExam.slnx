@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SmartExam.Api/SmartExam.Api.csproj" />
+  <Project Path="SmartExam.Application/SmartExam.Application.csproj" />
+  <Project Path="SmartExam.Domain/SmartExam.Domain.csproj" />
+  <Project Path="SmartExam.Infrastructure/SmartExam.Infrastructure.csproj" />
+</Solution>
